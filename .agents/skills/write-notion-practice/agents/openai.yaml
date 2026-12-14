@@ -1,0 +1,4 @@
+interface:
+  display_name: "노션 실습 페이지 작성"
+  short_description: "강의 예제 코드를 짧은 설명과 복사용 코드로 노션에 작성합니다"
+  default_prompt: "$write-notion-practice 요청한 예제를 기존 DI·IoC 페이지처럼 간결한 노션 실습 페이지로 작성해 줘."
